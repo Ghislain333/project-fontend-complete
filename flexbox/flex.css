@@ -1,0 +1,49 @@
+*{
+margin: 0;
+padding: 0;
+
+}
+#container{
+    font-size: 40px;
+    font-family: sans-serif;
+    margin: 40px;
+    background-color: #ddd;
+    
+}
+.text1{
+    background-color: blueviolet;;
+  
+}
+.text2{
+    background-color: orangered;;
+  
+}
+.text3{
+    background-color: green;
+    height: 150px;
+  
+}
+.text4{
+    background-color: goldenrod;
+    
+  
+}
+.text5{
+    background-color: palevioletred;
+   
+  
+}
+.text6{
+    background-color:steelblue;
+    
+  
+}
+.text7{
+    background-color: yellow;
+    
+}
+.text8{
+    background-color: crimson;
+    
+  
+}
